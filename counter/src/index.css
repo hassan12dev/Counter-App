@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    min-height: 100vh;
+  background-image: linear-gradient(to right, rgb(51, 65, 70), rgb(44, 44, 45))
+}
+
+.app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background-color: rgba(50, 50, 50, 0.8);
+    padding: 30px 50px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: white;
+ 
+}
+.App-heading{
+    font-size: 35px;
+    font-weight: 500;
+   text-shadow: 3px 2px 2px rgba(0, 0, 0, 0.5);
+}
+.display {
+    background-color: rgb(38, 38, 38);
+    padding-top: 20px;
+    border-radius: 20px
+}
+
+.counter-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+
+}
+
+.btn {
+    background-color: orange;
+    color: white;
+    border: none;
+    font-size: 25px;
+    padding: 10px 18px;
+    margin: 0 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+.count {
+    font-size: 70px;
+    min-width: 130px;
+    display: inline-block;
+
+}
+
+.multi-buttons button {
+    margin: 10px 10px;
+    padding: 15px 30px;
+    font-size: 14px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.multi-buttons button:hover {
+    background-color: white;
+    color: black;
+}
+
+.reset-btn-box {
+    margin-top: 20px;
+}
+
+.reset-btn {
+    padding: 20px 50px;
+    font-size: 16px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.reset-btn:hover {
+    transform: scale(1.1);
+    background-color: darkred;
+}
