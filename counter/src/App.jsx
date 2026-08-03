@@ -1,4 +1,4 @@
-//import { useState } from "react";
+import { useEffect, useState } from "react";
 // import "./App.css";
 
 // function App() {
@@ -61,31 +61,27 @@
 // export default App;
 
 
-import { useEffect, useState } from "react";
+// function App() {
+//   const [users, setUsers] = useState([])
+//   useEffect(() => {
+//     async function fetchData() {
+//       const res = await fetch("https://jsonplaceholder.typicode.com/users");
+//       const data = await res.json();
+//       setUsers(data)
+//     }
+//     fetchData()
+//   }, [])
+//   console.log(users);
 
-function App() {
-
-  const [users, setUsers] = useState([]);
-
-  useEffect(() => {
-
-    fetch("https://jsonplaceholder.typicode.com/users")
-      .then(res => res.json())
-      .then(data => setUsers(data));
-
-  }, []);
-
-  return (
-    <>
-      {
-        users.map(user => (
-          <p key={user.id}>
-            {user.name}
-          </p>
-        ))
-      }
-    </>
-  );
-}
-
-export default App;
+//   return (
+//     <div>
+//       {users.map(users => (
+//         <div key={users.id}>
+//           <p>{users.name}</p>
+//           <p>{users.email}</p>
+//         </div>
+//       ))}
+//     </div>
+//   )
+// }
+// export default App;
