@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+//import { useEffect, useState } from "react";
 // import "./App.css";
 
 // function App() {
@@ -85,6 +85,72 @@ import { useEffect, useState } from "react";
 //   )
 // }
 // export default App;
+
+
+
+
+
+
+// import useFetch from "./hook/useFetch";
+
+// function App() {
+//     const {
+//         data,
+//         loading,
+//         error
+//     } = useFetch("https://jsonplaceholder.typicode.com/users");
+
+//     if (loading) return <h2>Loading...</h2>;
+
+//     if (error) return <h2>{error}</h2>;
+
+//     return (
+//         <div>
+//             {data &&
+//                 data.map((user) => (
+//                     <h3 key={user.id}>{user.name}</h3>
+//                 ))}
+//         </div>
+//     );
+// }
+
+// export default App;
+
+
+import { useState, useEffect } from "react";
+import useDebounce from "./hook/useDebounce"
+function App() {
+  const [search, setSearch] = useState("");
+
+  const debouncedSearch = useDebounce(search, 500);
+
+  useEffect(() => {
+    if (debouncedSearch) {
+      console.log("API Call:", debouncedSearch);
+
+      // Example:
+      // fetch(`/api/search?q=${debouncedSearch}`)
+    }
+  }, [debouncedSearch]);
+
+  return (
+    <div>
+      <input
+        type="text"
+        placeholder="Search..."
+        value={search}
+        onChange={(e) => setSearch(e.target.value)}
+      />
+    </div>
+  );
+}
+
+export default App;
+
+
+
+
+
 
 
 
